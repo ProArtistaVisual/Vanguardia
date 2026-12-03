@@ -16,9 +16,9 @@ import path from "path"
 // of apps/vite/package.json). Workspace sub-deps (clsx, radix-*, vaul, cmdk,
 // react-hook-form, etc.) are reached via the @vibe/ui entries crawl above.
 export default defineConfig({
-  base: // Absolute so the router basename and asset URLs resolve on deep links.
+  // Ruta base para GitHub Pages (debe coincidir con el nombre del repositorio).
   // Publish and HTML export pass their own base.
-  base: "/",
+  base: "/Vanguardia/",
   plugins: [react(), tailwindcss(), mercuryViewportPlugin()],
   resolve: {
     alias: {
